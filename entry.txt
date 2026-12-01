@@ -1,0 +1,1 @@
+This lock is held across the network call, so every slow request becomes a queue — the code does not share the resource, it rations it by accident.
